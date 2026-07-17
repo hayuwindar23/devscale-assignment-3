@@ -1,0 +1,33 @@
+{
+  "name": "api",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm with-env tsx watch src/index.ts",
+    "worker:dev": "pnpm with-env tsx watch src/worker.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start:worker": "node dist/worker.js",
+    "db:migrate": "pnpm with-env prisma migrate dev",
+    "db:deploy": "pnpm with-env prisma migrate deploy",
+    "db:generate": "pnpm with-env prisma generate",
+    "db:studio": "pnpm with-env prisma studio",
+    "db:seed": "pnpm with-env tsx prisma/seed.ts",
+    "with-env": "dotenv -e ../../.env --"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.0.8",
+    "@prisma/client": "^6.19.0",
+    "bullmq": "^5.79.2",
+    "dotenv": "^17.4.2",
+    "hono": "^4.12.27",
+    "ioredis": "^5.11.1",
+    "openai": "^5.20.0",
+    "prisma": "^6.19.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.17",
+    "tsx": "^4.23.0",
+    "typescript": "^5.8.3"
+  }
+}

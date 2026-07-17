@@ -1,0 +1,34 @@
+{
+  "name": "monorepo-app",
+  "version": "1.0.0",
+  "description": "Assignment 2 - AI school recommendation in Devscale monorepo format",
+  "main": "index.js",
+  "scripts": {
+    "dev": "pnpm run --parallel dev",
+    "worker:dev": "pnpm run --filter=api worker:dev",
+    "build": "pnpm run --recursive build",
+    "db:migrate": "pnpm run --filter=api db:migrate",
+    "db:generate": "pnpm run --filter=api db:generate",
+    "db:studio": "pnpm run --filter=api db:studio",
+    "db:seed": "pnpm run --filter=api db:seed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.13.1",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "tsx": "^4.23.0",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "dotenv-cli": "^11.0.0"
+  }
+}
