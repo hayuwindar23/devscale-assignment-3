@@ -1,4 +1,4 @@
-# Assignment 2 - AI Product with TypeScript
+# Assignment 3 - AI Product with TypeScript
 
 Aplikasi full-stack rekomendasi SMA/SMK di Provinsi DI Yogyakarta. Project ini menggunakan struktur yang mengikuti repository **Devscale Indonesia `monorepo-app`**: aplikasi dipisahkan menjadi `apps/api` dan `apps/frontend`, seluruh package dikelola menggunakan pnpm workspace, environment dibaca dari satu file `.env` di root, dan frontend serta API dapat dijalankan bersamaan dengan satu perintah.
 
